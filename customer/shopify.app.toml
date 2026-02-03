@@ -2,7 +2,7 @@
 
 client_id = "45843386c10adbbd74f814edc6a6d2a4"
 name = "toolbox"
-application_url = "https://example.com"
+application_url = "https://toolbox-zwow.vercel.app"
 embedded = true
 
 [build]
@@ -24,9 +24,9 @@ api_version = "2026-04"
 scopes = "read_customer_events,read_customers,write_customers"
 
 [auth]
-redirect_urls = [ "https://example.com/api/auth" ]
+redirect_urls = [ "https://toolbox-zwow.vercel.app/api/auth" ]
 
 [app_proxy]
-url = "https://SEU_DOMINIO_PUBLICO/app/proxy"
-subpath = "toolbox"
 prefix = "apps"
+subpath = "toolbox"
+url = "https://toolbox-zwow.vercel.app/app/proxy"
