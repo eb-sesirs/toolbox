@@ -1,0 +1,234 @@
+{{ 'customer.css' | asset_url | stylesheet_tag }}
+
+{% if section.blocks.size > 0 %}
+  <script src="{{ 'animated-image-collage.js' | asset_url }}" defer="defer"></script>
+{% endif %}
+
+<script>
+  (function () {
+    try {
+      var params = new URLSearchParams(window.location.search);
+      var isStep2 = params.get('step') === 'metafields';
+      if (!isStep2) return;
+
+      document.documentElement.classList.add('js-step2');
+
+      // fallback: também marca o body quando existir
+      function markBody() {
+        if (document.body) document.body.classList.add('js-step2');
+      }
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', markBody);
+      } else {
+        markBody();
+      }
+
+      // DEBUG opcional: descomente para confirmar
+      // console.log('STEP2 ATIVO', window.location.href);
+    } catch (e) {}
+  })();
+</script>
+
+<style>
+  /* Etapa 1: esconder o app */
+  html:not(.js-step2) #shopify-section-176977609084dfcb23,
+  body:not(.js-step2) #shopify-section-176977609084dfcb23 {
+    display: none !important;
+  }
+
+  /* Etapa 2: esconder ESTA section do main-register (id real garantido) */
+  html.js-step2 #shopify-section-{{ section.id }},
+  body.js-step2 #shopify-section-{{ section.id }} {
+    display: none !important;
+  }
+
+  /* Opcional: aparar margens do app */
+  html.js-step2 #shopify-section-176977609084dfcb23,
+  body.js-step2 #shopify-section-176977609084dfcb23 {
+    margin-top: 0 !important;
+  }
+</style>
+
+<div class="login-section-wrapper color-{{ section.settings.color_scheme }} section--has-overlay {% if section.settings.header_transparent %} section--header-light {% endif %}">
+  <div class="customer login register container {% if section.blocks.size > 0 %}customer--collage{% endif %}">
+    <div class="login__wrapper">
+      <div class="login__col">
+        {% if section.settings.image != blank %}
+          {%- capture style -%}
+            object-position: {{ section.settings.image.presentation.focal_point }};
+          {%- endcapture -%}
+          {{
+            section.settings.image.preview_image
+            | image_url: width: 2500
+            | image_tag:
+              loading: 'lazy',
+              widths: '246, 493, 600, 713, 823, 990, 1100, 1206, 1346, 1426, 1646, 1946, 2100, 2200, 2300, 2400, 2500',
+              style: style
+          }}
+        {% endif %}
+      </div>
+
+      <div class="login__col">
+        <div class="login__form color-background-1">
+          <div class="page-header">
+            <div class="page-header__inner">
+              <h1 class="title--page login__title h4">
+                {{ 'customer.register.title' | t }}
+                {% render 'icon-account-line' %}
+              </h1>
+            </div>
+          </div>
+
+          {%- form 'create_customer' -%}
+            <input type="hidden" name="return_to" value="{{ routes.account_register_url }}?step=metafields">
+            <div class="field">
+              <input
+                dir="ltr"
+                type="text"
+                name="customer[first_name]"
+                id="RegisterForm-FirstName"
+                {% if form.first_name %}
+                  value="{{ form.first_name }}"
+                {% endif %}
+                autocomplete="given-name"
+                aria-required="true"
+                placeholder="Helen"
+                required
+              >
+              <label for="RegisterForm-FirstName">{{ 'customer.register.first_name' | t }}</label>
+            </div>
+            <div class="field">
+              <input
+                dir="ltr"
+                type="text"
+                name="customer[last_name]"
+                id="RegisterForm-LastName"
+                {% if form.last_name %}
+                  value="{{ form.last_name }}"
+                {% endif %}
+                autocomplete="family-name"
+                aria-required="true"
+                placeholder="Smith"
+                required
+              >
+              <label for="RegisterForm-LastName">{{ 'customer.register.last_name' | t }}</label>
+            </div>
+            <div class="field field--email">
+              <input
+                dir="ltr"
+                type="email"
+                name="customer[email]"
+                id="RegisterForm-email"
+                {% if form.email %}
+                  value="{{ form.email }}"
+                {% endif %}
+                spellcheck="false"
+                autocapitalize="off"
+                autocomplete="email"
+                aria-required="true"
+                {% if form.errors contains 'email' %}
+                  aria-invalid="true" aria-describedby="RegisterForm-email-error"
+                {% endif %}
+                placeholder="{{ 'customer.login_page.email_placeholder' | t }}"
+                required
+              >
+              <label for="RegisterForm-email">{{ 'customer.register.email' | t }}</label>
+              {%- if form.errors contains 'email' -%}
+                <span id="RegisterForm-email-error" class="form__message body-small">
+                  {{ form.errors.translated_fields.email | capitalize }}
+                  {{ form.errors.messages.email }}.
+                </span>
+              {%- endif -%}
+            </div>
+            <div class="field field--pass">
+              <div class="button-pass-visibility">
+                {% render 'icon-eye' %}
+                {% render 'icon-eye-close' %}
+              </div>
+              <input
+                dir="ltr"
+                type="password"
+                name="customer[password]"
+                id="RegisterForm-password"
+                aria-required="true"
+                placeholder="{{ 'customer.login_page.password_placeholder' | t }}"
+                {% if form.errors contains 'password' %}
+                  aria-invalid="true" aria-describedby="RegisterForm-password-error"
+                {% endif %}
+                required
+              >
+              <label for="RegisterForm-password">{{ 'customer.register.password' | t }}</label>
+              {%- if form.errors contains 'password' -%}
+                <span id="RegisterForm-password-error" class="form__message body-small">
+                  {{ form.errors.translated_fields.password | capitalize }}
+                  {{ form.errors.messages.password }}.
+                </span>
+              {%- endif -%}
+              {%- if form.errors contains 'form' -%}
+                <span id="RegisterForm-email-error" class="form__message body-small">
+                  {{ 'customer.login_page.customer_exist' | t }}
+                </span>
+              {%- endif -%}
+            </div>
+            <div class="login__buttons login__buttons--space-between">
+              <button id="RegisterSubmit" class="button button--primary register__create-acc focus-inset">
+                {{ 'customer.register.submit' | t }}
+              </button>
+              <div class="login__create-acc">
+                <span>{{ 'customer.register.have_account' | t }}</span>
+                <a href="{{ routes.account_login_url }}" class="button button--simple button--arrow focus-inset">
+                  <span>{{ 'customer.login_page.title' | t }}</span> {% render 'icon-button-arrow' %}
+                </a>
+              </div>
+            </div>
+          {%- endform -%}
+        </div>
+      </div>
+    </div>
+
+    {% if section.blocks.size > 0 %}
+      {% render 'account-collage', section: section %}
+    {% endif %}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "t:sections.main-register.name",
+  "tag": "section",
+  "class": "spaced-section login-section",
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "default": "background-3",
+      "label": "t:sections.all.color_scheme.label"
+    },
+    {
+      "type": "checkbox",
+      "id": "header_transparent",
+      "label": "t:sections.all.header_transparent.label",
+      "info": "t:sections.all.header_transparent.info",
+      "default": false
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "t:sections.all.image.label"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "column",
+      "name": "t:sections.main-login.blocks.column.name",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "t:sections.all.image.label"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,48 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-register",
+      "blocks": {
+        "column_DYfCPf": {
+          "type": "column",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "column_DYfCPf"
+      ],
+      "settings": {
+        "color_scheme": "",
+        "header_transparent": false
+      }
+    },
+    "177012811666960d64": {
+      "type": "apps",
+      "blocks": {
+        "toolbox_dados_fiscais_B6xpph": {
+          "type": "shopify://apps/toolbox/blocks/dados_fiscais/019c0af5-c863-7dc1-b1c6-9cf5802052b0",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "toolbox_dados_fiscais_B6xpph"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "177012811666960d64"
+  ]
+}

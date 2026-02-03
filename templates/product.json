@@ -1,0 +1,491 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "complementary_8MGrTY": {
+          "type": "complementary",
+          "settings": {
+            "color_scheme": "background-1",
+            "subheading": "",
+            "subheading_style": "subtitle",
+            "subheading_icon": "none",
+            "heading": "You May Also Like",
+            "heading_size": "h2",
+            "text": "",
+            "products_limit": 6,
+            "image_ratio": "5/4",
+            "image_fit": "cover",
+            "show_secondary_image": true,
+            "show_vendor": false,
+            "show_desc": false,
+            "columns_mobile": "1",
+            "padding_top": "m",
+            "padding_bottom": "no-indent"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h2"
+          }
+        },
+        "vendor": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": ""
+          }
+        },
+        "tags": {
+          "type": "tags",
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "description": ""
+          }
+        },
+        "0fc59a09-3b64-468f-9f54-41442c84fe7b": {
+          "type": "text_with_icon",
+          "settings": {
+            "show_text_with_icon_1": true,
+            "icon_1": "clock-1",
+            "text_1": "Carga horária 8 Horas{{ product.metafields.custom.carga_horaria.value }}",
+            "show_text_with_icon_2": true,
+            "icon_2": "shuffle",
+            "text_2": "Flexibilidade Total",
+            "box_shadow": true,
+            "icon_style": "colored",
+            "icon_fill_type": "gradient"
+          }
+        },
+        "521dc3a3-2c9d-4972-8263-6b274bd24492": {
+          "type": "text_with_icon",
+          "settings": {
+            "show_text_with_icon_1": true,
+            "icon_1": "presentation-2",
+            "text_1": "4 Módulos",
+            "show_text_with_icon_2": true,
+            "icon_2": "devices",
+            "text_2": "100% Online",
+            "box_shadow": true,
+            "icon_style": "colored",
+            "icon_fill_type": "gradient"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "unavailable_options_clickable": false
+          }
+        },
+        "inventory": {
+          "type": "inventory",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_quantity": false,
+            "show_gift_card_recipient": false
+          }
+        },
+        "pickup_availability": {
+          "type": "pickup_availability",
+          "settings": {}
+        },
+        "dropdown_information_hJAF6F": {
+          "type": "dropdown_information",
+          "settings": {
+            "characteristics": false,
+            "heading": "Objetivos",
+            "description": "<ul><li>Capacitar profissionais experientes a compreender e se adaptar ao cenário profissional atual, no qual a Inteligência Artificial desempenha um papel cada vez mais crucial.</li></ul>",
+            "button_show": false,
+            "button_label": "Show More",
+            "button_link": "",
+            "default_open": false
+          }
+        },
+        "dropdown_information_GzGXkW": {
+          "type": "dropdown_information",
+          "settings": {
+            "characteristics": false,
+            "heading": "Pré-requisitos",
+            "description": "<ul><li>Idade mínima de 40 anos completos.</li><li>Computador com acesso à internet e conhecimentos básicos em informática.</li><li>Para uma melhor experiência, use fones de ouvido.</li><li>Sistemas operacionais compatíveis com dispositivos móveis (IOS/Android).</li><li>Acesso a computador com Internet (conexão de, no mínimo, 1Mbps).</li></ul>",
+            "button_show": false,
+            "button_label": "Show More",
+            "button_link": "",
+            "default_open": false
+          }
+        },
+        "dropdown_information_njixQU": {
+          "type": "dropdown_information",
+          "settings": {
+            "characteristics": false,
+            "heading": "Competências abordadas",
+            "description": "<ul><li>Conhecer estratégias para se manter atualizado em IA.</li><li>Conhecer os tipos de IAs e a sua aplicabilidade.</li><li>Reconhecer as implicações éticas e sociais do uso da inteligência artificial.</li><li>Compreender os conceitos fundamentais da inteligência artificial.</li></ul>",
+            "button_show": false,
+            "button_label": "Show More",
+            "button_link": "",
+            "default_open": false
+          }
+        },
+        "dropdown_information_MHhXy7": {
+          "type": "dropdown_information",
+          "settings": {
+            "characteristics": false,
+            "heading": "Habilidades",
+            "description": "<ul><li>Refletir sobre a evolução da IA ao longo dos anos e sobre seus benefícios e limitações.</li><li>Selecionar a inteligência artificial que mais se adequa ao objetivo do usuário.</li><li>Utilizar a inteligência artificial no dia a dia, respeitando a ética e privacidade.</li><li>Aplicar estratégias para se manter atualizado no que se refere à inteligência artificial.</li></ul>",
+            "button_show": false,
+            "button_label": "Show More",
+            "button_link": "",
+            "default_open": false
+          }
+        },
+        "dropdown_information_KAh6eF": {
+          "type": "dropdown_information",
+          "settings": {
+            "characteristics": false,
+            "heading": "Conteúdo",
+            "description": "<ul><li>Módulo 1 - Desvendando a IA: conceitos fundamentais;</li><li>Módulo 2 - Adaptando-se ao novo cenário: utilizando a IA no dia a dia;</li><li>Módulo 3 - Ética, segurança e privacidade na era das Ias;</li><li>Módulo 4 - Estratégias para a atualização profissional.</li></ul>",
+            "button_show": false,
+            "button_label": "Show More",
+            "button_link": "",
+            "default_open": false
+          }
+        },
+        "c5319fc4-5e5d-4b46-951a-8a6c63156a2e": {
+          "type": "share",
+          "settings": {
+            "share_label": "Compartilhar",
+            "show_share_facebook": true,
+            "show_share_twitter": true,
+            "show_share_pinterest": true,
+            "show_share_copy": true
+          }
+        }
+      },
+      "block_order": [
+        "complementary_8MGrTY",
+        "title",
+        "vendor",
+        "tags",
+        "description",
+        "0fc59a09-3b64-468f-9f54-41442c84fe7b",
+        "521dc3a3-2c9d-4972-8263-6b274bd24492",
+        "price",
+        "variant_picker",
+        "inventory",
+        "buy_buttons",
+        "pickup_availability",
+        "dropdown_information_hJAF6F",
+        "dropdown_information_GzGXkW",
+        "dropdown_information_njixQU",
+        "dropdown_information_MHhXy7",
+        "dropdown_information_KAh6eF",
+        "c5319fc4-5e5d-4b46-951a-8a6c63156a2e"
+      ],
+      "settings": {
+        "desktop_alignment": "left",
+        "mobile_alignment": "before",
+        "gallery_type": "slider_previews",
+        "variant_media_display": "hide_unselected_variant_media",
+        "aspect_ratio": "1/1",
+        "image_fit": "cover",
+        "image_fit_modal": "cover",
+        "padding_bottom": "l"
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "settings": {
+        "color_scheme": "background-2",
+        "subheading": "Recomendados para você",
+        "subheading_style": "subtitle",
+        "subheading_icon": "none",
+        "heading": "Quem viu também gostou",
+        "heading_size": "h2",
+        "text": "",
+        "products_limit": 4,
+        "image_ratio": "5/4",
+        "image_fit": "cover",
+        "add_border_radius_when_contain": false,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_desc": false,
+        "padding_top": "l",
+        "padding_bottom": "l"
+      }
+    },
+    "slideshow_Ehecp9": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_BbnLf3": {
+          "type": "slide",
+          "settings": {
+            "color_scheme": "background-1",
+            "icon": "none",
+            "image": "shopify://shop_images/portrait-office-woman-with-laptop-glasses-confidence-consulting-research-business-planning-networking-girl-with-computer-financial-administration-happy-smile-desk.jpg",
+            "overlay_opacity": 0.8,
+            "show_video": false,
+            "loop_video": true,
+            "heading": "Do seu jeito",
+            "heading_size": "recommended",
+            "heading_level": "h2",
+            "description": "Acesse quando quiser, de qualquer dispositivo, no ritmo que  funcionar para você.",
+            "tab_heading": "Aprenda no seu ritmo",
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": "",
+            "overlay_link": false
+          }
+        },
+        "slide_3n6pEG": {
+          "type": "slide",
+          "settings": {
+            "color_scheme": "background-1",
+            "icon": "none",
+            "image": "shopify://shop_images/business-portrait-woman-digital-agency-with-smile-confidence-creative-developer-office-happy-website-designer-consultant-tech-startup-with-computer-notes-coworking-space_1.jpg",
+            "overlay_opacity": 0.5,
+            "show_video": false,
+            "loop_video": true,
+            "heading": "Conteúdo feito para a prática",
+            "heading_size": "recommended",
+            "heading_level": "h2",
+            "description": "This section is perfect for adding context—describe what makes this offer or collection special and why customers should check it out.",
+            "tab_heading": "Conteúdo feito para a prática",
+            "show_button": false,
+            "button_style": "simple_link",
+            "button_label": "Shop Now",
+            "button_link": "",
+            "overlay_link": false
+          }
+        },
+        "slide_FqM8pg": {
+          "type": "slide",
+          "settings": {
+            "color_scheme": "background-1",
+            "icon": "none",
+            "image": "shopify://shop_images/hand-over-a-cellphone-showing-shopify-app.jpg",
+            "overlay_opacity": 0.5,
+            "show_video": false,
+            "loop_video": true,
+            "heading": "Spotlight on Bestsellers",
+            "heading_size": "recommended",
+            "heading_level": "h2",
+            "description": "This section is perfect for adding context—describe what makes this offer or collection special and why customers should check it out.",
+            "tab_heading": "Certificado incluído",
+            "show_button": true,
+            "button_style": "simple_link",
+            "button_label": "Shop Now",
+            "button_link": "",
+            "overlay_link": false
+          }
+        },
+        "slide_QdtwaJ": {
+          "type": "slide",
+          "settings": {
+            "color_scheme": "background-3",
+            "icon": "none",
+            "overlay_opacity": 0.5,
+            "show_video": false,
+            "loop_video": true,
+            "heading": "Spotlight on Bestsellers",
+            "heading_size": "recommended",
+            "heading_level": "h2",
+            "description": "This section is perfect for adding context—describe what makes this offer or collection special and why customers should check it out.",
+            "tab_heading": "Your tab heading",
+            "show_button": true,
+            "button_style": "simple_link",
+            "button_label": "Shop Now",
+            "button_link": "",
+            "overlay_link": false
+          }
+        }
+      },
+      "block_order": [
+        "slide_BbnLf3",
+        "slide_3n6pEG",
+        "slide_FqM8pg",
+        "slide_QdtwaJ"
+      ],
+      "name": "t:sections.slideshow.presets.name",
+      "settings": {
+        "layout": "simple",
+        "header_overlay": false,
+        "full_width": false,
+        "color_scheme": "background-2",
+        "enable_border": false,
+        "border_full": false,
+        "subheading": "",
+        "subheading_style": "subtitle",
+        "subheading_icon": "none",
+        "heading": "Por que fazer um curso na FIERGS  EDU?",
+        "heading_size": "h2",
+        "heading_level": "h2",
+        "heading_line": "simple",
+        "line_color": "#262626",
+        "word_break": false,
+        "text": "",
+        "heading_animation": "rolling",
+        "word_break_an": true,
+        "text_align": "left",
+        "height": "3/2",
+        "text_align_content": "left",
+        "enable_autoplay": true,
+        "enable_parallax": true,
+        "enable_pagination": true,
+        "pagination_type": "tabs",
+        "pagination_color_scheme": "scheme-47e4eaa2-6205-47ac-84fb-b307b9b2c193",
+        "pagination_width": "medium",
+        "enable_navigation": false,
+        "navigation_color_scheme": "",
+        "slide_duration": 5,
+        "icon_size": "recommended",
+        "icon_style": "colored",
+        "icon_fill_type": "solid",
+        "show_tab_icon": false,
+        "padding_top": "no-indent",
+        "padding_bottom": "no-indent",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "collapsible_content_iqeiLi": {
+      "type": "collapsible-content",
+      "blocks": {
+        "accordion_bLPFan": {
+          "type": "accordion",
+          "settings": {
+            "question": "Here can be a commonly asked question about your product or service.",
+            "answer": "<p>Here can be a brief but clear response to the question, giving customers a quick answer without unnecessary details.</p>",
+            "opened": true
+          }
+        },
+        "accordion_mwga6a": {
+          "type": "accordion",
+          "settings": {
+            "question": "Here can be a commonly asked question about your product or service.",
+            "answer": "<p>Here can be a brief but clear response to the question, giving customers a quick answer without unnecessary details.</p>",
+            "opened": true
+          }
+        },
+        "accordion_4cyccq": {
+          "type": "accordion",
+          "settings": {
+            "question": "Here can be a commonly asked question about your product or service.",
+            "answer": "<p>Here can be a brief but clear response to the question, giving customers a quick answer without unnecessary details.</p>",
+            "opened": true
+          }
+        },
+        "accordion_DjbLjR": {
+          "type": "accordion",
+          "settings": {
+            "question": "Here can be a commonly asked question about your product or service.",
+            "answer": "<p>Here can be a brief but clear response to the question, giving customers a quick answer without unnecessary details.</p>",
+            "opened": false
+          }
+        },
+        "accordion_8EJwpj": {
+          "type": "accordion",
+          "settings": {
+            "question": "Here can be a commonly asked question about your product or service.",
+            "answer": "<p>Here can be a brief but clear response to the question, giving customers a quick answer without unnecessary details.</p>",
+            "opened": false
+          }
+        }
+      },
+      "block_order": [
+        "accordion_bLPFan",
+        "accordion_mwga6a",
+        "accordion_4cyccq",
+        "accordion_DjbLjR",
+        "accordion_8EJwpj"
+      ],
+      "name": "t:sections.collapsible-content.name",
+      "settings": {
+        "layout": "background",
+        "color_scheme": "background-1",
+        "enable_border": false,
+        "border_full": false,
+        "subheading": "",
+        "subheading_style": "subtitle",
+        "subheading_icon": "none",
+        "heading": "Perguntas frequentes",
+        "heading_size": "h2",
+        "heading_level": "h2",
+        "heading_line": "simple",
+        "line_color": "#262626",
+        "word_break": false,
+        "heading_animation": "none",
+        "word_break_an": false,
+        "text": "",
+        "text_align": "center",
+        "row_color_scheme": "scheme-47e4eaa2-6205-47ac-84fb-b307b9b2c193",
+        "padding_top": "l",
+        "padding_bottom": "l",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "image_banner_qFkCrf": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "full_width": true,
+        "color_scheme": "",
+        "image": "shopify://shop_images/inside-the-brewery.jpg",
+        "enable_link": false,
+        "link": "",
+        "image_ratio": "2/1",
+        "image_ratio_mobile": "2/1",
+        "opacity_overlay": 0.3,
+        "icon": "none",
+        "icon_color_scheme": "background-2",
+        "icon_size": "large",
+        "icon_style": "colored",
+        "icon_fill_type": "gradient",
+        "box_shadow": true,
+        "subheading": "",
+        "subheading_style": "subtitle",
+        "heading": "Pronto para levar a FIERGS EDU para sua empresa?",
+        "heading_size": "h2",
+        "heading_level": "h2",
+        "text_information": "<p>Acesse gratuitamente e comece a desenvolver sua equipe hoje mesmo.</p>",
+        "text_align": "center",
+        "text_width": "small",
+        "show_view_all": true,
+        "button_label": "Ativar acesso gratuito",
+        "button_style": "primary",
+        "button_link": "",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "product-recommendations",
+    "slideshow_Ehecp9",
+    "collapsible_content_iqeiLi",
+    "image_banner_qFkCrf"
+  ]
+}

@@ -1,0 +1,837 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero": {
+      "type": "hero",
+      "blocks": {
+        "block_1": {
+          "type": "subtitle",
+          "settings": {
+            "subheading": "The Best Tech Services Platform",
+            "subheading_style": "subtitle subtitle--secondary",
+            "subheading_icon": "lightning-bolt-2"
+          }
+        },
+        "block_2": {
+          "type": "title",
+          "settings": {
+            "heading": "Your <span style=\"text-decoration:underline\">Trusted Partner</span> in Technology Services",
+            "heading_size": "h1",
+            "heading_level": "h2",
+            "heading_line": "background",
+            "line_color": "#ede9ff",
+            "word_break": false,
+            "heading_animation": "none",
+            "word_break_an": false
+          }
+        },
+        "block_3": {
+          "type": "description",
+          "settings": {
+            "description": "We provide cutting-edge solutions to transform your business operations, drive innovation, and ensure seamless scalability."
+          }
+        },
+        "block_4": {
+          "type": "buttons",
+          "settings": {
+            "show_button_1": true,
+            "button_label_1": "Shop All",
+            "button_link_1": "",
+            "button_style_1": "primary",
+            "show_button_2": true,
+            "button_label_2": "Explore Features",
+            "button_link_2": "",
+            "button_style_2": "simple"
+          }
+        },
+        "79f5167b-f778-4981-9307-7c7c4b11ae51": {
+          "type": "users",
+          "settings": {
+            "user_text": "89% of Customers Recommend Digital Services"
+          }
+        }
+      },
+      "block_order": [
+        "block_1",
+        "block_2",
+        "block_3",
+        "block_4",
+        "79f5167b-f778-4981-9307-7c7c4b11ae51"
+      ],
+      "settings": {
+        "layout": "horizontal",
+        "header_overlay": false,
+        "header_transparent": false,
+        "block_type": "plain",
+        "color_scheme": "background-1",
+        "full_screen": false,
+        "show_video": false,
+        "overlay_opacity": 0.2,
+        "image_ratio": "adapt",
+        "object_fit": "cover",
+        "desktop_image_position": "after",
+        "mobile_image_position": "after",
+        "mobile_image_overlay": "overlay",
+        "horizontal_alignment": "center",
+        "vertical_alignment": "bottom",
+        "padding_top": "s",
+        "padding_bottom": "xs"
+      }
+    },
+
+    "52593399-7350-40c9-a09f-3f36a7b89755": {
+      "type": "steps",
+      "blocks": {
+        "template--16900796285170__52593399-7350-40c9-a09f-3f36a7b89755-step-1": {
+          "type": "step",
+          "settings": {
+            "number": "",
+            "heading": "Organize Contacts Efficiently",
+            "text": "Centralize all client details, including names, emails, and phone numbers, for easy management and quick access anytime.",
+            "show_button": false,
+            "button_style": "simple",
+            "button_label": "Know More",
+            "button_link": ""
+          }
+        },
+        "template--16900796285170__52593399-7350-40c9-a09f-3f36a7b89755-step-2": {
+          "type": "step",
+          "settings": {
+            "number": "",
+            "heading": "Track Progress Seamlessly",
+            "text": "Monitor your project milestones and key statistics in real-time to stay on top of every task and goal.",
+            "show_button": false,
+            "button_style": "simple",
+            "button_label": "Know More",
+            "button_link": ""
+          }
+        },
+        "template--16900796285170__52593399-7350-40c9-a09f-3f36a7b89755-step-3": {
+          "type": "step",
+          "settings": {
+            "number": "",
+            "heading": "Engage Smarter",
+            "text": "Leverage data insights to personalize communication, strengthen relationships, and improve outcomes.",
+            "show_button": false,
+            "button_style": "simple",
+            "button_label": "Know More",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16900796285170__52593399-7350-40c9-a09f-3f36a7b89755-step-1",
+        "template--16900796285170__52593399-7350-40c9-a09f-3f36a7b89755-step-2",
+        "template--16900796285170__52593399-7350-40c9-a09f-3f36a7b89755-step-3"
+      ],
+      "settings": {
+        "layout": "collapsible",
+        "enable_arrows": true,
+        "color_scheme": "background-2",
+        "subheading": "Steps",
+        "subheading_style": "subtitle",
+        "subheading_icon": "none",
+        "heading": "Three Guiding Steps for Business Sucess",
+        "heading_size": "h2",
+        "heading_level": "h2",
+        "heading_line": "simple",
+        "line_color": "#1566e0",
+        "word_break": false,
+        "heading_animation": "none",
+        "word_break_an": false,
+        "text": "Manage your business effortlessly with our streamlined tools.",
+        "text_align": "left",
+        "columns_to_show": 3,
+        "image_ratio": "landscape",
+        "number_size": "recommended",
+        "step_heading_size": "recommended",
+        "text_size": "recommended",
+        "padding_top": "l",
+        "padding_bottom": "l",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "fcdccba2-3798-4f1f-9704-3387ec1b3ca2": {
+      "type": "multicolumn",
+      "blocks": {
+        "template--15231063785533__fcdccba2-3798-4f1f-9704-3387ec1b3ca2-column-2": {
+          "type": "column",
+          "settings": {
+            "icon": "chart-2",
+            "icon_color_scheme": "background-2",
+            "icon_fill_type": "gradient",
+            "enable_link": false,
+            "link": "",
+            "heading": "Analytics & Insights",
+            "text": "<p>Monitor sales trends and client data with powerful analytics to make smarter, data-driven decisions.</p>",
+            "show_button": false,
+            "button_label": "Label",
+            "button_link": "",
+            "button_style": "simple"
+          }
+        },
+        "template--15231063785533__fcdccba2-3798-4f1f-9704-3387ec1b3ca2-column-3": {
+          "type": "column",
+          "settings": {
+            "icon": "user-4",
+            "icon_color_scheme": "",
+            "icon_fill_type": "gradient",
+            "enable_link": false,
+            "link": "",
+            "heading": "Lead Management",
+            "text": "<p>Track and nurture leads effortlessly to convert prospects into loyal customers with a focused approach.</p>",
+            "show_button": false,
+            "button_label": "Label",
+            "button_link": "",
+            "button_style": "simple"
+          }
+        },
+        "template--15231063785533__fcdccba2-3798-4f1f-9704-3387ec1b3ca2-column-4": {
+          "type": "column",
+          "settings": {
+            "icon": "rocket",
+            "icon_color_scheme": "",
+            "icon_fill_type": "gradient",
+            "enable_link": false,
+            "link": "",
+            "heading": "Sales Acceleration",
+            "text": "<p>Automate sales processes and close deals faster with tools that help your team meet their targets efficiently.</p>",
+            "show_button": false,
+            "button_label": "Label",
+            "button_link": "",
+            "button_style": "simple"
+          }
+        },
+        "56a7a52d-d565-47c8-82ec-725024f45a1e": {
+          "type": "column",
+          "settings": {
+            "icon": "folder-2",
+            "icon_color_scheme": "background-1",
+            "icon_fill_type": "gradient",
+            "enable_link": false,
+            "link": "",
+            "heading": "Document Storage",
+            "text": "<p>Securely store and organize client files in one central location, making them easy to find and manage anytime.</p>",
+            "show_button": false,
+            "button_label": "Label",
+            "button_link": "",
+            "button_style": "simple"
+          }
+        }
+      },
+      "block_order": [
+        "template--15231063785533__fcdccba2-3798-4f1f-9704-3387ec1b3ca2-column-2",
+        "template--15231063785533__fcdccba2-3798-4f1f-9704-3387ec1b3ca2-column-3",
+        "template--15231063785533__fcdccba2-3798-4f1f-9704-3387ec1b3ca2-column-4",
+        "56a7a52d-d565-47c8-82ec-725024f45a1e"
+      ],
+      "settings": {
+        "section_type": "transparent",
+        "color_scheme": "background-1",
+        "enable_border": true,
+        "border_full": true,
+        "multicolumn_to_show": 4,
+        "content_horizontal_alignment": "left",
+        "content_vertical_alignment": "top",
+        "gap": "large",
+        "enable_mobile_overflow_slider": false,
+        "subheading": "BENEFÍCIOS",
+        "subheading_style": "subtitle",
+        "subheading_icon": "none",
+        "heading": "Aprenda com mais facilidade",
+        "heading_size": "h2",
+        "heading_level": "h2",
+        "heading_line": "simple",
+        "line_color": "#1566e0",
+        "word_break": false,
+        "heading_animation": "none",
+        "word_break_an": false,
+        "text": "<p>Use o acesso liberado pela sua empresa e entre na plataforma gratuitamente.</p>",
+        "text_align": "left",
+        "icon_size": "recommended",
+        "box_shadow": true,
+        "icon_style": "colored",
+        "image_width": "medium",
+        "image_ratio": "portrait",
+        "object_fit": "cover",
+        "card_heading_size": "h5",
+        "padding_top": "s",
+        "padding_bottom": "no-indent",
+        "margin_top": "no-indent",
+        "margin_bottom": "m"
+      }
+    },
+    "1be51960-8550-4cf6-887b-24d3803155e5": {
+      "type": "numbers",
+      "blocks": {
+        "template--16900796285170__1be51960-8550-4cf6-887b-24d3803155e5-column-1": {
+          "type": "column",
+          "settings": {
+            "number": "10 000+",
+            "heading": "Downloads & Counting",
+            "description": "Come aboard and be part of a swiftly expanding community that trusts, values, and benefits with over 10 000+ downloads.",
+            "icon": "chart-3",
+            "icon_color": "contrast",
+            "icon_fill_type": "solid",
+            "show_button": false,
+            "button_label": "Label",
+            "button_link": ""
+          }
+        },
+        "template--16900796285170__1be51960-8550-4cf6-887b-24d3803155e5-column-2": {
+          "type": "column",
+          "settings": {
+            "number": "95%",
+            "heading": "User Satisfaction",
+            "description": "With a staggering 95% user satisfaction rate, our platform stands as a testament to quality and reliability.",
+            "icon": "hand-1",
+            "icon_color": "contrast",
+            "icon_fill_type": "gradient",
+            "show_button": false,
+            "button_label": "Label",
+            "button_link": ""
+          }
+        },
+        "template--16900796285170__1be51960-8550-4cf6-887b-24d3803155e5-column-3": {
+          "type": "column",
+          "settings": {
+            "number": "500+",
+            "heading": "Businesses Transformed",
+            "description": "Join the ranks of enterprises that have witnessed firsthand the positive domino effect of our solutions.",
+            "icon": "user-5",
+            "icon_color": "contrast",
+            "icon_fill_type": "gradient",
+            "show_button": false,
+            "button_label": "Label",
+            "button_link": ""
+          }
+        },
+        "165338b0-6c9a-4f69-83ff-ed9c6b0cef77": {
+          "type": "column",
+          "settings": {
+            "number": "20 000",
+            "heading": "Hours Saved",
+            "description": "We've successfully saved over 20 000 hours across diverse sectors, emphasizing our commitment to streamlining processes.",
+            "icon": "clock-2",
+            "icon_color": "contrast",
+            "icon_fill_type": "gradient",
+            "show_button": false,
+            "button_label": "Label",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16900796285170__1be51960-8550-4cf6-887b-24d3803155e5-column-1",
+        "template--16900796285170__1be51960-8550-4cf6-887b-24d3803155e5-column-2",
+        "template--16900796285170__1be51960-8550-4cf6-887b-24d3803155e5-column-3",
+        "165338b0-6c9a-4f69-83ff-ed9c6b0cef77"
+      ],
+      "settings": {
+        "layout": "columns",
+        "block_type": "plain",
+        "columns_to_row": 4,
+        "color_scheme": "",
+        "enable_border": true,
+        "border_full": false,
+        "subheading": "Work for results",
+        "subheading_style": "subtitle",
+        "subheading_icon": "none",
+        "heading": "",
+        "heading_size": "h2",
+        "heading_level": "h2",
+        "heading_line": "simple",
+        "line_color": "#1566e0",
+        "word_break": false,
+        "text": "",
+        "text_align": "left",
+        "number_size": "recommended",
+        "icon_size": "recommended",
+        "card_heading_size": "recommended",
+        "number_size_first": "large",
+        "icon_size_first": "extra-large",
+        "card_heading_size_first": "h4",
+        "padding_top": "m",
+        "padding_bottom": "l"
+      }
+    },
+    "9b376f88-6df0-4ceb-ac6f-790180cdfe62": {
+      "type": "popular-products",
+      "settings": {
+        "color_scheme": "background-2",
+        "enable_border": true,
+        "border_full": true,
+        "subheading": "CURSOS E TRILHAS",
+        "subheading_style": "subtitle",
+        "subheading_icon": "none",
+        "heading": "Explore tudo o que sua equipe pode aprender",
+        "heading_size": "h2",
+        "heading_level": "h2",
+        "heading_line": "simple",
+        "line_color": "#1566e0",
+        "word_break": false,
+        "heading_animation": "typewriter",
+        "word_break_an": true,
+        "text": "Acesse conteúdos organizados por trilhas, temas e níveis — sempre atualizados e  pensados para gerar resultados.",
+        "product_list": ["toolbox", "curso"],
+        "products_to_show": 4,
+        "image_ratio": "4/5",
+        "image_fit": "cover",
+        "add_border_radius_when_contain": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_desc": true,
+        "columns_mobile": "1",
+        "enable_mobile_overflow_slider": true,
+        "button_show": true,
+        "button_label": "Ver todos",
+        "button_style": "primary",
+        "button_link": "",
+        "padding_top": "l",
+        "padding_bottom": "l",
+        "margin_top": "m",
+        "margin_bottom": "m"
+      }
+    },
+    "products_grid_7iUrik": {
+      "type": "products-grid",
+      "name": "Para aumentar produtividade",
+      "settings": {
+        "collection": "cursos",
+        "product_list": [],
+        "products_per_page": 12,
+        "columns": 4,
+        "sort": "products_high",
+        "image_ratio": "4/5",
+        "image_fit": "cover",
+        "add_border_radius_when_contain": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_desc": true,
+        "subheading": "",
+        "heading": "Para aumentar produtividade",
+        "heading_size": "h3",
+        "heading_level": "h1",
+        "text": "",
+        "button_show": true,
+        "button_label": "Ver todos",
+        "button_style": "primary",
+        "button_link": "",
+        "columns_mobile": "2",
+        "padding_top": "s",
+        "padding_bottom": "s"
+      }
+    },
+    "1f309bc4-1a66-455b-90cb-63c739d1df21": {
+      "type": "multirow",
+      "blocks": {
+        "template--15231063785533__1f309bc4-1a66-455b-90cb-63c739d1df21-column-1": {
+          "type": "column",
+          "settings": {
+            "icon": "lightning-bolt-1",
+            "icon_color_scheme": "",
+            "icon_fill_type": "gradient",
+            "show_video": false,
+            "autoplay_video": true,
+            "muted_video": true,
+            "loop_video": true,
+            "heading": "Cutting-Edge <span style=\"text-decoration:underline\">Solutions</span> for Modern Tech Challenges",
+            "heading_line": "background",
+            "line_color": "#ede9ff",
+            "word_break": false,
+            "text": "<p>Whether you're looking to centralize your content repository or leverage analytics for insights our system has got you covered.</p>",
+            "show_button": true,
+            "button_label": "Know More",
+            "button_link": "",
+            "button_style": "primary"
+          }
+        }
+      },
+      "block_order": [
+        "template--15231063785533__1f309bc4-1a66-455b-90cb-63c739d1df21-column-1"
+      ],
+      "settings": {
+        "section_type": "transparent",
+        "color_scheme": "background-2",
+        "subheading": "",
+        "subheading_style": "subtitle",
+        "subheading_icon": "none",
+        "heading": "",
+        "heading_size": "h2",
+        "heading_level": "h2",
+        "heading_line": "simple",
+        "line_color": "#1566e0",
+        "word_break": false,
+        "heading_animation": "none",
+        "word_break_an": false,
+        "text": "",
+        "text_align": "left",
+        "icon_size": "recommended",
+        "box_shadow": true,
+        "icon_style": "colored",
+        "image_alignment": "right",
+        "image_width": "large",
+        "image_ratio": "landscape",
+        "object_fit": "cover",
+        "card_heading_size": "h2",
+        "padding_top": "l",
+        "padding_bottom": "l",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "aa66337f-82f0-4c84-aea6-b5ef91ad5d40": {
+      "type": "animated-image-collage",
+      "blocks": {
+        "template--15231063785533__aa66337f-82f0-4c84-aea6-b5ef91ad5d40-column-1": {
+          "type": "column",
+          "settings": {
+            "image_width": 420
+          }
+        },
+        "template--15231063785533__aa66337f-82f0-4c84-aea6-b5ef91ad5d40-column-2": {
+          "type": "column",
+          "settings": {
+            "image_width": 420
+          }
+        },
+        "template--15231063785533__aa66337f-82f0-4c84-aea6-b5ef91ad5d40-column-3": {
+          "type": "column",
+          "settings": {
+            "image_width": 420
+          }
+        },
+        "template--15231063785533__aa66337f-82f0-4c84-aea6-b5ef91ad5d40-column-4": {
+          "type": "column",
+          "settings": {
+            "image_width": 420
+          }
+        },
+        "template--15231063785533__aa66337f-82f0-4c84-aea6-b5ef91ad5d40-column-5": {
+          "type": "column",
+          "settings": {
+            "image_width": 420
+          }
+        },
+        "template--15231063785533__aa66337f-82f0-4c84-aea6-b5ef91ad5d40-column-10": {
+          "type": "column",
+          "settings": {
+            "image_width": 420
+          }
+        },
+        "template--15231063785533__aa66337f-82f0-4c84-aea6-b5ef91ad5d40-column-11": {
+          "type": "column",
+          "settings": {
+            "image_width": 420
+          }
+        },
+        "template--15231063785533__aa66337f-82f0-4c84-aea6-b5ef91ad5d40-column-12": {
+          "type": "column",
+          "settings": {
+            "image_width": 420
+          }
+        }
+      },
+      "block_order": [
+        "template--15231063785533__aa66337f-82f0-4c84-aea6-b5ef91ad5d40-column-1",
+        "template--15231063785533__aa66337f-82f0-4c84-aea6-b5ef91ad5d40-column-2",
+        "template--15231063785533__aa66337f-82f0-4c84-aea6-b5ef91ad5d40-column-3",
+        "template--15231063785533__aa66337f-82f0-4c84-aea6-b5ef91ad5d40-column-4",
+        "template--15231063785533__aa66337f-82f0-4c84-aea6-b5ef91ad5d40-column-5",
+        "template--15231063785533__aa66337f-82f0-4c84-aea6-b5ef91ad5d40-column-10",
+        "template--15231063785533__aa66337f-82f0-4c84-aea6-b5ef91ad5d40-column-11",
+        "template--15231063785533__aa66337f-82f0-4c84-aea6-b5ef91ad5d40-column-12"
+      ],
+      "settings": {
+        "section_type": "right",
+        "color_scheme": "background-1",
+        "header_overlay": false,
+        "header_transparent": false,
+        "column_to_show": 3,
+        "opacity_overlay": 0.3,
+        "full_width": true,
+        "icon": "none",
+        "icon_color_scheme": "",
+        "icon_style": "contrast",
+        "icon_fill_type": "gradient",
+        "icon_size": "recommended",
+        "box_shadow": true,
+        "subheading": "5.00 from 144+ reviews",
+        "subheading_style": "subtitle subtitle--secondary",
+        "subheading_icon": "star",
+        "heading": "Prioritize Safety and Ethics in Your <span style=\"text-decoration:underline\">Services Spotlight</span>",
+        "heading_size": "h1",
+        "heading_level": "h2",
+        "heading_line": "background",
+        "line_color": "#cce1f9",
+        "word_break": false,
+        "heading_animation": "none",
+        "word_break_an": false,
+        "text": "Expert guidance to conquer any challenge that comes your way.",
+        "enable_subscribe": false,
+        "button_label_subscribe": "Label",
+        "color_scheme_subscribe": "background-1",
+        "enable_box_shadow": true,
+        "button_style_subscribe": "primary",
+        "show_button": true,
+        "button_label": "Shop All",
+        "button_link": "",
+        "button_style": "primary",
+        "show_button_2": true,
+        "button_label_2": "Explore Features",
+        "button_link_2": "",
+        "button_style_2": "simple_link",
+        "padding_top": "m",
+        "padding_bottom": "m",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "collapsible-content": {
+      "type": "collapsible-content",
+      "blocks": {
+        "block_1": {
+          "type": "accordion",
+          "settings": {
+            "question": "What is the primary function of your service?",
+            "answer": "<p>Our service primarily aims to provide users with seamless digital solutions tailored to their needs, helping them enhance productivity and make the most of their time.</p>",
+            "opened": true
+          }
+        },
+        "block_2": {
+          "type": "accordion",
+          "settings": {
+            "question": "How can I get started with your service?",
+            "answer": "<p>Simply sign up, choose the desired package or feature, and follow the step-by-step onboarding process. Our user-friendly interface and dedicated support team ensure a quick start for all our users.</p>",
+            "opened": false
+          }
+        },
+        "block_3": {
+          "type": "accordion",
+          "settings": {
+            "question": "Are there any costs associated with using your service?",
+            "answer": "<p>The free version provides access to basic features, while our premium plans, available at varying price points, unlock advanced capabilities and functionalities tailored for professionals and businesses.</p>",
+            "opened": false
+          }
+        },
+        "7552c54f-3e3c-4f7a-9e1c-4d097610bea1": {
+          "type": "accordion",
+          "settings": {
+            "question": "How do you ensure the security and privacy of user data?",
+            "answer": "<p>User data security and privacy are our top priorities. We employ industry-leading encryption methods, regular security audits, and stringent data handling policies. Additionally, we never sell or share your data with third parties without explicit consent.</p>",
+            "opened": false
+          }
+        }
+      },
+      "block_order": [
+        "block_1",
+        "block_2",
+        "block_3",
+        "7552c54f-3e3c-4f7a-9e1c-4d097610bea1"
+      ],
+      "settings": {
+        "layout": "background",
+        "color_scheme": "",
+        "enable_border": true,
+        "border_full": true,
+        "subheading": "Frequently Asked Questions",
+        "subheading_style": "subtitle",
+        "subheading_icon": "none",
+        "heading": "Questions & Answers",
+        "heading_size": "h2",
+        "heading_level": "h2",
+        "heading_line": "simple",
+        "line_color": "#1566e0",
+        "word_break": false,
+        "heading_animation": "none",
+        "word_break_an": false,
+        "text": "Clarify any uncertainties you might have, ensuring a smooth and hassle-free experience for everyone.",
+        "text_align": "center",
+        "row_color_scheme": "",
+        "padding_top": "l",
+        "padding_bottom": "l",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "image-banner": {
+      "type": "image-banner",
+      "settings": {
+        "full_width": false,
+        "color_scheme": "background-1",
+        "enable_link": false,
+        "link": "",
+        "image_ratio": "adapt",
+        "image_ratio_mobile": "adapt",
+        "opacity_overlay": 0.3,
+        "icon": "hand-1",
+        "icon_color_scheme": "background-1",
+        "icon_size": "large",
+        "icon_style": "contrast",
+        "icon_fill_type": "gradient",
+        "box_shadow": false,
+        "subheading": "",
+        "subheading_style": "subtitle",
+        "heading": "Connect. Communicate. Collaborate",
+        "heading_size": "h2",
+        "heading_level": "h2",
+        "text_information": "",
+        "text_align": "bottom-left",
+        "text_width": "small",
+        "show_view_all": true,
+        "button_label": "Contact Us",
+        "button_style": "primary",
+        "button_link": "",
+        "margin_top": "no-indent",
+        "margin_bottom": "l"
+      }
+    },
+    "slideshow_C6ApBp": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_aAKLKF": {
+          "type": "slide",
+          "settings": {
+            "color_scheme": "background-1",
+            "icon": "none",
+            "image": "shopify://shop_images/portrait-office-woman-with-laptop-glasses-confidence-consulting-research-business-planning-networking-girl-with-computer-financial-administration-happy-smile-desk.jpg",
+            "overlay_opacity": 0.8,
+            "show_video": false,
+            "loop_video": true,
+            "heading": "Do seu jeito",
+            "heading_size": "recommended",
+            "heading_level": "h2",
+            "description": "Acesse quando quiser, de qualquer dispositivo, no ritmo que  funcionar para você.",
+            "tab_heading": "Aprenda no seu ritmo",
+            "show_button": false,
+            "button_style": "primary",
+            "button_label": "Shop Now",
+            "button_link": "",
+            "overlay_link": false
+          }
+        },
+        "slide_p9QAmj": {
+          "type": "slide",
+          "settings": {
+            "color_scheme": "background-1",
+            "icon": "none",
+            "image": "shopify://shop_images/business-portrait-woman-digital-agency-with-smile-confidence-creative-developer-office-happy-website-designer-consultant-tech-startup-with-computer-notes-coworking-space_1.jpg",
+            "overlay_opacity": 0.5,
+            "show_video": false,
+            "loop_video": true,
+            "heading": "Conteúdo feito para a prática",
+            "heading_size": "recommended",
+            "heading_level": "h2",
+            "description": "This section is perfect for adding context—describe what makes this offer or collection special and why customers should check it out.",
+            "tab_heading": "Your tab heading",
+            "show_button": false,
+            "button_style": "simple_link",
+            "button_label": "Shop Now",
+            "button_link": "",
+            "overlay_link": false
+          }
+        },
+        "slide_GUf7Cm": {
+          "type": "slide",
+          "settings": {
+            "color_scheme": "background-1",
+            "icon": "none",
+            "image": "shopify://shop_images/hand-over-a-cellphone-showing-shopify-app.jpg",
+            "overlay_opacity": 0.5,
+            "show_video": false,
+            "loop_video": true,
+            "heading": "Spotlight on Bestsellers",
+            "heading_size": "recommended",
+            "heading_level": "h2",
+            "description": "This section is perfect for adding context—describe what makes this offer or collection special and why customers should check it out.",
+            "tab_heading": "Your tab heading",
+            "show_button": true,
+            "button_style": "simple_link",
+            "button_label": "Shop Now",
+            "button_link": "",
+            "overlay_link": false
+          }
+        }
+      },
+      "block_order": ["slide_aAKLKF", "slide_p9QAmj", "slide_GUf7Cm"],
+      "name": "t:sections.slideshow.presets.name",
+      "settings": {
+        "layout": "simple",
+        "header_overlay": false,
+        "full_width": false,
+        "color_scheme": "background-2",
+        "enable_border": false,
+        "border_full": false,
+        "subheading": "Por que fazer um curso na Toolbox?",
+        "subheading_style": "subtitle",
+        "subheading_icon": "none",
+        "heading": "Por que fazer um curso na Toolbox?",
+        "heading_size": "h2",
+        "heading_level": "h2",
+        "heading_line": "simple",
+        "line_color": "#1566e0",
+        "word_break": false,
+        "text": "Teste 1",
+        "heading_animation": "rolling",
+        "word_break_an": true,
+        "text_align": "left",
+        "height": "21/9",
+        "text_align_content": "bottom-left",
+        "enable_autoplay": true,
+        "enable_parallax": true,
+        "enable_pagination": true,
+        "pagination_type": "tabs_full",
+        "pagination_color_scheme": "background-1",
+        "pagination_width": "large",
+        "enable_navigation": true,
+        "navigation_color_scheme": "",
+        "slide_duration": 5,
+        "icon_size": "recommended",
+        "icon_style": "contrast",
+        "icon_fill_type": "solid",
+        "show_tab_icon": true,
+        "padding_top": "no-indent",
+        "padding_bottom": "no-indent",
+        "margin_top": "no-indent",
+        "margin_bottom": "no-indent"
+      }
+    },
+    "context-modal": {
+      "type": "context-modal",
+      "name": "Modal de Contexto",
+      "settings": {
+        "heading": "Bem-vindo",
+        "text": "Selecione seu perfil:",
+        "button_label_pf": "Para Mim (PF)",
+        "color_btn_1_bg": "#000000",
+        "color_btn_1_text": "#ffffff",
+        "button_label_pj": "Para Empresa (PJ)",
+        "color_btn_2_bg": "#f0f0f0",
+        "color_btn_2_text": "#000000"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "52593399-7350-40c9-a09f-3f36a7b89755",
+    "fcdccba2-3798-4f1f-9704-3387ec1b3ca2",
+    "1be51960-8550-4cf6-887b-24d3803155e5",
+    "9b376f88-6df0-4ceb-ac6f-790180cdfe62",
+    "products_grid_7iUrik",
+    "1f309bc4-1a66-455b-90cb-63c739d1df21",
+    "aa66337f-82f0-4c84-aea6-b5ef91ad5d40",
+    "collapsible-content",
+    "image-banner",
+    "slideshow_C6ApBp",
+    "context-modal"
+  ]
+}

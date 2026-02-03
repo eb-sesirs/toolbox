@@ -1,0 +1,381 @@
+{% comment %}
+  TOOLBOX — Dados Fiscais (PF/PJ) com trava do tipo
+  Metafields esperados:
+    - custom.tipo_pessoa  (PF|PJ)
+    - custom.cpf
+    - custom.cnpj
+    - custom.razao_social (opcional)
+    - custom.responsavel  (opcional)
+  Envia POST para /apps/toolbox (App Proxy)
+{% endcomment %}
+
+{% if customer == blank %}
+  <div style="padding:16px;border:1px solid #eee;border-radius:12px;">
+    <p style="margin:0;">Você precisa estar logado para acessar este formulário.</p>
+    <p style="margin:8px 0 0;">
+      <a href="/account/login">Fazer login</a>
+    </p>
+  </div>
+{% else %}
+  {%- liquid
+    assign saved_tipo = customer.metafields.custom.tipo_pessoa.value | default: ''
+    assign saved_cpf = customer.metafields.custom.cpf.value | default: ''
+    assign saved_cnpj = customer.metafields.custom.cnpj.value | default: ''
+    assign saved_razao = customer.metafields.custom.razao_social.value | default: ''
+    assign saved_resp = customer.metafields.custom.responsavel.value | default: ''
+
+    assign ctx = cart.attributes.site_context | default: ''
+    assign ctx_up = ctx | upcase
+    assign ctx_tipo = ''
+    if ctx_up == 'PJ'
+      assign ctx_tipo = 'PJ'
+    elsif ctx_up == 'PF'
+      assign ctx_tipo = 'PF'
+    endif
+
+    assign initial_tipo = saved_tipo
+    if initial_tipo == ''
+      if ctx_tipo != ''
+        assign initial_tipo = ctx_tipo
+      else
+        assign initial_tipo = 'PF'
+      endif
+    endif
+
+    assign hard_lock = false
+    assign lock_reason = ''
+    if saved_cpf != ''
+      assign hard_lock = true
+      assign initial_tipo = 'PF'
+      assign lock_reason = 'PF'
+    elsif saved_cnpj != ''
+      assign hard_lock = true
+      assign initial_tipo = 'PJ'
+      assign lock_reason = 'PJ'
+    endif
+  -%}
+
+  <div class="toolbox-card" style="border:1px solid #eee;border-radius:16px;padding:18px;max-width:820px;">
+    <h2 style="margin:0 0 6px;">Dados fiscais (PF/PJ)</h2>
+    <p style="margin:0 0 16px;opacity:.8;">
+      Preencha para finalizar seu cadastro. O tipo (PF/PJ) fica travado depois que você salva CPF/CNPJ.
+    </p>
+
+    <div id="toolbox-msg" style="margin:0 0 12px; font-weight:600;"></div>
+
+    <form id="toolbox-form" novalidate>
+      <!-- Tipo -->
+      <div style="display:flex; flex-direction:column; gap:6px; margin-bottom:10px;">
+        <label style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+          <span style="min-width:140px;">Tipo de cadastro</span>
+          <select
+            id="toolbox-tipo"
+            name="tipo"
+            style="padding:10px;border:1px solid #ddd;border-radius:10px;min-width:220px;"
+          >
+            <option value="PF">Pessoa Física (PF)</option>
+            <option value="PJ">Pessoa Jurídica (PJ)</option>
+          </select>
+        </label>
+
+        {% if hard_lock %}
+          <small style="opacity:.8;">
+            Tipo travado como <strong>{{ lock_reason }}</strong> porque já existe
+            <strong>
+              {%- if lock_reason == 'PF' %}CPF{% else %}CNPJ{% endif -%}
+            </strong>
+            salvo.
+          </small>
+        {% else %}
+          <small id="toolbox-unlock-wrap" style="opacity:.85;">
+            <span id="toolbox-unlock-text"></span>
+            <button
+              id="toolbox-unlock-btn"
+              type="button"
+              style="padding:0;border:0;background:transparent;color:#0f599f;cursor:pointer;text-decoration:underline;"
+            >
+              Clique aqui
+            </button>
+          </small>
+        {% endif %}
+      </div>
+
+      <!-- Bloco PF -->
+      <div id="toolbox-pf" style="display:none;">
+        <h3 style="margin:16px 0 10px;">Pessoa Física</h3>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr; gap:12px;">
+          <label style="display:flex;flex-direction:column;gap:6px;">
+            CPF
+            <input
+              id="pf_cpf"
+              name="pf_cpf"
+              type="text"
+              inputmode="numeric"
+              placeholder="Somente números"
+              value="{{ saved_cpf }}"
+              style="padding:10px;border:1px solid #ddd;border-radius:10px;"
+            >
+          </label>
+        </div>
+      </div>
+
+      <!-- Bloco PJ -->
+      <div id="toolbox-pj" style="display:none;">
+        <h3 style="margin:16px 0 10px;">Pessoa Jurídica</h3>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr; gap:12px;">
+          <label style="display:flex;flex-direction:column;gap:6px;">
+            CNPJ
+            <input
+              id="pj_cnpj"
+              name="pj_cnpj"
+              type="text"
+              inputmode="numeric"
+              placeholder="Somente números"
+              value="{{ saved_cnpj }}"
+              style="padding:10px;border:1px solid #ddd;border-radius:10px;"
+            >
+          </label>
+
+          <label style="display:flex;flex-direction:column;gap:6px;">
+            Razão Social / Nome Fantasia (opcional)
+            <input
+              id="pj_razao"
+              name="pj_razao"
+              type="text"
+              value="{{ saved_razao }}"
+              style="padding:10px;border:1px solid #ddd;border-radius:10px;"
+            >
+          </label>
+
+          <label style="display:flex;flex-direction:column;gap:6px;">
+            Responsável (opcional)
+            <input
+              id="pj_resp"
+              name="pj_resp"
+              type="text"
+              value="{{ saved_resp }}"
+              style="padding:10px;border:1px solid #ddd;border-radius:10px;"
+            >
+          </label>
+        </div>
+      </div>
+
+      <div style="display:flex; gap:10px; align-items:center; margin-top:18px; flex-wrap:wrap;">
+        <button
+          id="btn-salvar-fiscal"
+          type="submit"
+          style="padding:12px 16px;border-radius:12px;border:1px solid #111;background:#111;color:#fff;cursor:pointer;"
+        >
+          Salvar e continuar
+        </button>
+      </div>
+    </form>
+  </div>
+
+  <script>
+  (function(){
+    const $ = (id) => document.getElementById(id);
+
+    const tipoEl = $("toolbox-tipo");
+    const pfBox  = $("toolbox-pf");
+    const pjBox  = $("toolbox-pj");
+    const msgEl  = $("toolbox-msg");
+    const formEl = $("toolbox-form");
+    const btnEl  = $("btn-salvar-fiscal");
+
+    const unlockWrap = $("toolbox-unlock-wrap");
+    const unlockBtn  = $("toolbox-unlock-btn");
+    const unlockText = $("toolbox-unlock-text");
+
+    const HARD_LOCK = {{ hard_lock | json }};
+    const SAVED_CPF = {{ saved_cpf | json }};
+    const SAVED_CNPJ = {{ saved_cnpj | json }};
+    const INITIAL_TIPO = {{ initial_tipo | json }};
+
+    const onlyDigits = (v) => String(v || "").replace(/\D+/g, "");
+    const val = (id) => ($(id)?.value || "").trim();
+
+    function setMsg(text, ok){
+      if (!msgEl) return;
+      msgEl.textContent = text || "";
+      msgEl.style.color = ok ? "#0a7a2f" : "#b42318";
+    }
+
+    function currentTipo(){
+      const t = (tipoEl?.value || "PF").toUpperCase();
+      return t === "PJ" ? "PJ" : "PF";
+    }
+
+    function syncUI(){
+      const tipo = currentTipo();
+      if (pfBox) pfBox.style.display = (tipo === "PF") ? "block" : "none";
+      if (pjBox) pjBox.style.display = (tipo === "PJ") ? "block" : "none";
+    }
+
+    // soft-lock: dropdown começa travado no contexto
+    let softUnlocked = false;
+
+    function lockDropdown(){
+      if (!tipoEl) return;
+      tipoEl.disabled = true;
+      softUnlocked = false;
+      if (unlockText && unlockBtn) {
+        unlockText.textContent =
+          (tipoEl.value === "PF")
+            ? "Você não é pessoa física?"
+            : "Você não é pessoa jurídica?";
+        unlockBtn.textContent = "Clique aqui";
+      }
+    }
+
+    function unlockDropdown(){
+      // Só permite destravar se ainda NÃO tiver cpf/cnpj salvo
+      if (SAVED_CPF || SAVED_CNPJ) return;
+      if (!tipoEl) return;
+      tipoEl.disabled = false;
+      softUnlocked = true;
+      if (unlockText && unlockBtn) {
+        if (unlockText && unlockBtn) {
+          unlockText.textContent = "Seleção liberada para ajuste:";
+          unlockBtn.textContent = "Bloquear novamente";
+        }
+      }
+    }
+
+    function toggleUnlock(){
+      if (HARD_LOCK) return;
+      if (softUnlocked) lockDropdown();
+      else unlockDropdown();
+    }
+
+    // impedir troca se já existe cpf/cnpj (hard lock real)
+    function applyLocks(){
+      if (!tipoEl) return;
+
+      // valor inicial
+      tipoEl.value = INITIAL_TIPO || "PF";
+
+      if (HARD_LOCK) {
+        // trava definitivo
+        tipoEl.disabled = true;
+        if (unlockWrap) unlockWrap.style.display = "none";
+      } else {
+        // trava por padrão, mas permite destravar via botão
+        lockDropdown();
+      }
+    }
+
+    async function submit(){
+      setMsg("", true);
+
+      const tipo = currentTipo();
+
+      // Observação: o proxy vai validar de novo, então aqui é só UX.
+      const payload = {
+        // opcional (proxy deve priorizar logged_in_customer_id)
+        customerId: "{{ customer.id }}",
+        tipo,
+        cpf: tipo === "PF" ? onlyDigits(val("pf_cpf")) : "",
+        cnpj: tipo === "PJ" ? onlyDigits(val("pj_cnpj")) : "",
+        razao_social: tipo === "PJ" ? val("pj_razao") : "",
+        responsavel: tipo === "PJ" ? val("pj_resp") : ""
+      };
+
+      btnEl.disabled = true;
+      btnEl.textContent = "Salvando...";
+
+      try {
+  const res = await fetch("/apps/customer", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  });
+
+  // Se o proxy não existir, Shopify volta 404 (HTML)
+  if (res.status === 404) {
+    setMsg("Erro: App Proxy /apps/toolbox não está configurado nesta loja.", false);
+    return;
+  }
+
+  // Tenta ler como texto primeiro, depois converte pra JSON se der
+  const raw = await res.text().catch(() => "");
+  let json = {};
+  try { json = raw ? JSON.parse(raw) : {}; } catch (e) {}
+
+  if (res.ok && json.success) {
+    setMsg("Dados salvos com sucesso! Indo para a próxima etapa…", true);
+
+    // ✅ seu fluxo real de etapa 2 é metafields
+    window.location.href = "/account/register?step=metafields";
+    return;
+  }
+
+  const err =
+    json.error ||
+    (raw ? raw.slice(0, 200) : "") ||
+    `Falha ao salvar (HTTP ${res.status}).`;
+
+  setMsg("Erro: " + err, false);
+  if (json.userErrors) console.warn("Shopify userErrors:", json.userErrors);
+
+} catch (e) {
+  setMsg("Erro: " + e.message, false);
+} finally {
+  btnEl.disabled = false;
+  btnEl.textContent = "Salvar e continuar";
+}
+
+    }
+
+    // init
+    applyLocks();
+    syncUI();
+
+    if (tipoEl) {
+      tipoEl.addEventListener("change", () => {
+        // Ao trocar tipo (quando destravado), limpa o campo do outro tipo pra evitar confusão
+        if (currentTipo() === "PF") {
+          const cnpj = $("pj_cnpj"); if (cnpj) cnpj.value = "";
+        } else {
+          const cpf = $("pf_cpf"); if (cpf) cpf.value = "";
+        }
+        syncUI();
+        if (!HARD_LOCK && softUnlocked) {
+          // mantém texto do botão conforme tipo atual
+          if (unlockText && unlockBtn) {
+            unlockText.textContent = "Seleção liberada para ajuste:";
+            unlockBtn.textContent = "Bloquear novamente";
+          }
+        } else if (!HARD_LOCK) {
+          lockDropdown();
+        }
+      });
+    }
+
+    if (unlockBtn && !HARD_LOCK) {
+      unlockBtn.addEventListener("click", () => {
+        // se já houver cpf/cnpj, não faz nada (hard lock do lado do servidor também)
+        if (SAVED_CPF || SAVED_CNPJ) return;
+        toggleUnlock();
+      });
+    }
+
+    if (formEl) {
+      formEl.addEventListener("submit", (e) => {
+        e.preventDefault();
+        submit();
+      });
+    }
+  })();
+  </script>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Dados Fiscais (PF/PJ)",
+  "target": "section",
+  "settings": []
+}
+{% endschema %}
